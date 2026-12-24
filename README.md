@@ -1,5 +1,7 @@
 # みんなで育てるトークサイコロ
 
+[アプリを開く（GitHub Pages）](https://ryusukekimura.github.io/GitHub-Pages-tutorial/)
+
 お題をみんなで追加する、GitHub Pages 研修用のミニアプリです。ローカルでは `index.html` をダブルクリックして遊べます。
 
 ## 研修当日の手順（GitHub Desktop）
